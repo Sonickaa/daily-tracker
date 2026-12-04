@@ -180,6 +180,7 @@ function filteredDays() {
 
 function setView(view) {
   state.view = view;
+  hideTooltip();
   document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === view));
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
   const showFilters = view === "calendar" || view === "graphs";
@@ -294,8 +295,6 @@ function renderCalendar() {
   cal.innerHTML = html;
   cal.querySelectorAll(".cal-day[data-key]").forEach((cell) => {
     cell.addEventListener("click", () => { state.logDate = cell.dataset.key; setView("log"); });
-    cell.addEventListener("mousemove", (ev) => showTooltip(ev, dayTooltip(cell.dataset.key)));
-    cell.addEventListener("mouseleave", hideTooltip);
   });
 }
 
