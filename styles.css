@@ -13,8 +13,8 @@
   --danger: #d03b3b;
 
   /* categorical series (fixed order) */
-  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
-  --s5: #e87ba4; --s6: #008300; --s7: #6250d6; --s8: #e34948;
+  --s1: #1d5fe0; --s2: #f5660a; --s3: #10a34a; --s4: #f2c200;
+  --s5: #d4189b; --s6: #00a9c7; --s7: #7a3ce0; --s8: #8a5a2b;
   --s-other: #898781;
 
   /* diverging mood scale, school grades 1..5: green (great) <-> gray <-> red (awful) */
@@ -33,8 +33,8 @@
     --axis: #383835;
     --border: rgba(255, 255, 255, 0.1);
     --accent: #3987e5;
-    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
-    --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
+    --s1: #4a8bf5; --s2: #ff7a26; --s3: #27c062; --s4: #ffd21f;
+    --s5: #ee3fb4; --s6: #1cc4e0; --s7: #9b6bf5; --s8: #b07a45;
     --m1: #19b07c; --m2: #1f6e4f; --m3: #4a4945; --m4: #8a3b3b; --m5: #e66767;
     --m-ink-1: #0b0b0b; --m-ink-2: #f0efec; --m-ink-3: #f0efec; --m-ink-4: #f0efec; --m-ink-5: #0b0b0b;
   }
